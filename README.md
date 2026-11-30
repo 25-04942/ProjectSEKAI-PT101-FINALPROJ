@@ -76,8 +76,8 @@ Project SEKAI/
 **Requires:** JDK 11 or newer (a desktop display for the GUI; speakers optional).
 
 ```bash
-git clone https://github.com/<your-username>/<your-repo-name>.git
-cd "<your-repo-name>/Project SEKAI"
+git clone https://github.com/25-04942/ProjectSEKAI-PT101-FINALPROJ.git
+cd "ProjectSEKAI-PT101-FINALPROJ/Project SEKAI"
 javac Main.java
 ```
 

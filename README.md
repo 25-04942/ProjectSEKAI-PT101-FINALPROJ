@@ -2,10 +2,10 @@
 
 # 🎤 Project SEKAI
 
-### Banker's Algorithm Simulator — *Quadruple Baka Squad Edition*
+### Safe Execution and Kernel Allocation Interface*
 
 **PT 101 – Platform Technologies · Final Project (Topic 5: Deadlock Avoidance)**
-Batangas State University – Alangilan Campus · College of Informatics and Computing Sciences
+<br>Batangas State University – Alangilan Campus · College of Informatics and Computing Sciences
 1st Semester, AY 2026–2027
 
 ![Java](https://img.shields.io/badge/Java-11%2B-orange?logo=openjdk&logoColor=white)

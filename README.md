@@ -2,7 +2,7 @@
 
 # 🎤 Project SEKAI
 
-### Safe Execution and Kernel Allocation Interface*
+### Safe Execution and Kernel Allocation Interface
 
 **PT 101 – Platform Technologies · Final Project (Topic 5: Deadlock Avoidance)**
 <br>Batangas State University – Alangilan Campus · College of Informatics and Computing Sciences

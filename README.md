@@ -10,6 +10,7 @@
 
 ![Java](https://img.shields.io/badge/Java-11%2B-orange?logo=openjdk&logoColor=white)
 ![GUI](https://img.shields.io/badge/GUI-Swing-blue)
+![Tests](https://img.shields.io/badge/Tests-20%2F20%20passing-brightgreen)
 
 </div>
 
@@ -211,7 +212,13 @@ Tests 11–20 cover verdict detection, voice files, and narration timing (see `B
 
 ## 📚 References and Disclosure
 
-- *Final Project – Guidelines and General Instructions*, PT 101, BatStateU CICS (AY 2026–2027)
 - Silberschatz, Galvin, Gagne, *Operating System Concepts* (Banker's Algorithm by E. W. Dijkstra)
 - Character names and likenesses © Crypton Future Media, Internet Co., Ltd., and their respective creators; used for non-commercial educational purposes
-- **Tools and assistance used:** *list here, as course policy requires*
+- **Tools and assistance used:**
+  - **Claude AI (Anthropic):** helped design the UI of the project.
+  - **Google Antigravity:** helped debug and rearrange the code of the project.
+  - **Java (JDK) and Swing:** programming language and GUI library
+- **Assets:**
+  - 3D model of Akita Neru (`models/`): SketchFab ; model by Tigerar1
+  - Voice clips (`sounds/`): Voicemod Tuna, Hugging Face
+  - Images: emoji.gg, Pinterest

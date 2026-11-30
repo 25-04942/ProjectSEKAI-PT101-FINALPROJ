@@ -10,7 +10,6 @@ Batangas State University – Alangilan Campus · College of Informatics and Com
 
 ![Java](https://img.shields.io/badge/Java-11%2B-orange?logo=openjdk&logoColor=white)
 ![GUI](https://img.shields.io/badge/GUI-Swing-blue)
-![Tests](https://img.shields.io/badge/Tests-20%2F20%20passing-brightgreen)
 
 </div>
 

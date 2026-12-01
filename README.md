@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🎤 Project SEKAI
+#  Project SEKAI
 
 ### Safe Execution and Kernel Allocation Interface
 
@@ -16,7 +16,7 @@
 
 ---
 
-## 📖 About
+## About
 
 The **Banker's Algorithm** checks whether a system is in a **safe state**: whether every process can still finish in some order. If one exists, the state is **SAFE**. If not, it is **UNSAFE** and deadlock is possible.
 
@@ -24,7 +24,7 @@ Project SEKAI computes everything from the user's input, with no hard-coded resu
 
 ---
 
-## ✨ Features
+## Features
 
 - **Safety Algorithm** with a full step-by-step trace
 - **Resource-Request Algorithm**: returns `GRANT`, `WAIT`, or `ERROR`
@@ -44,7 +44,7 @@ Project SEKAI computes everything from the user's input, with no hard-coded resu
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 Project SEKAI/
@@ -71,7 +71,7 @@ Project SEKAI/
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 **Requires:** JDK 11 or newer (a desktop display for the GUI; speakers optional).
 
@@ -91,7 +91,7 @@ javac Main.java
 
 ---
 
-## 🕹️ User Guide
+## User Guide
 
 **Inputs:** number of processes (1–10), number of resource types (1–6), Total instances per resource, two of the three matrices (whole non-negative numbers), and optionally a requesting process with its request vector.
 
@@ -145,7 +145,7 @@ Request example: **P2 requests `1 0 2`** → **GRANT**
 
 ---
 
-## 🧠 How the Algorithm Works
+## How the Algorithm Works
 
 ```
 Need      = Max − Allocation
@@ -171,7 +171,7 @@ Available = Total − (column sums of Allocation)
 
 ---
 
-## ✅ Testing Evidence
+## Testing Evidence
 
 ```bash
 java Main --test      # 20/20 test cases passed
@@ -194,7 +194,7 @@ Tests 11–20 cover verdict detection, voice files, and narration timing (see `B
 
 ---
 
-## 👥 Team and Contributions
+## Team and Contributions
 
 **Group:** Quadruple Baka Squad
 
@@ -210,7 +210,7 @@ Tests 11–20 cover verdict detection, voice files, and narration timing (see `B
 
 ---
 
-## 📚 References and Disclosure
+## References and Disclosure
 
 - Silberschatz, Galvin, Gagne, *Operating System Concepts* (Banker's Algorithm by E. W. Dijkstra)
 - Character names and likenesses © Crypton Future Media, Internet Co., Ltd., and their respective creators; used for non-commercial educational purposes

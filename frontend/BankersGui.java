@@ -608,7 +608,7 @@ public final class BankersGui {
         greet();
 
         if (!GraphicsEnvironment.isHeadless()) {
-            frame = new JFrame("Project S.E.K.A.I - Safe Execution and Kernel Allocation Interface");
+            frame = new JFrame("Project S.E.K.A.I. - Safe Execution and Kernel Allocation Interface");
             frame.setDefaultCloseOperation(WindowConstants.EXIT_ON_CLOSE);
             frame.setContentPane(root);
             frame.setSize(1380, 880);

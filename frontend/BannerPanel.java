@@ -94,8 +94,8 @@ public final class BannerPanel extends JPanel {
         g.setStroke(new BasicStroke(2f));
         g.drawRoundRect(cx - 300, 12, 600, 86, 34, 34);
 
-        center(g, "Project S.E.K.A.I", cx, 51, AeroTheme.sans(Font.BOLD, 26), Color.WHITE);
-        center(g, "Project S.E.K.A.I", cx, 50, AeroTheme.sans(Font.BOLD, 26), new Color(0x06477E));
+        center(g, "Project S.E.K.A.I.", cx, 51, AeroTheme.sans(Font.BOLD, 26), Color.WHITE);
+        center(g, "Project S.E.K.A.I.", cx, 50, AeroTheme.sans(Font.BOLD, 26), new Color(0x06477E));
         center(g, "Safe Execution and Kernel Allocation Interface", cx, 74, AeroTheme.sans(Font.BOLD, 14), AeroTheme.INK);
         for (int i = 0; i < 4; i++) AeroTheme.gel(g, cx - 54 + i * 28, 82, 12, 12, 12, band[i]);
         g.dispose();
